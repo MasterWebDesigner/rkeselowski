@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Termos e Condições de Uso - Rubens Keselowski Advocacia & Consultoria Jurídica." />
+  <meta name="robots" content="index, follow" />
+  <title>Termos e Condições de Uso | Rubens Keselowski Advocacia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #F8FAFC;
+      --navy: #1E3A8A;
+      --navy-dark: #172B66;
+      --gold: #D97706;
+      --gold-dark: #B45309;
+      --text: #1E293B;
+      --text-light: #64748B;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --white: #FFFFFF;
+      --shadow-sm: 0 1px 3px rgba(30, 58, 138, 0.06);
+      --radius: 14px;
+      --container: 900px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    h1, h2, h3, .serif { font-family: 'Playfair Display', Georgia, serif; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+    .container { width: min(100% - 40px, var(--container)); margin-inline: auto; }
+
+    /* ============ HEADER ============ */
+    .header {
+      background: var(--navy);
+      box-shadow: 0 4px 20px rgba(10, 25, 60, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 0;
+    }
+
+    .logo { display: flex; align-items: center; gap: 12px; }
+
+    .logo-mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 1px;
+      box-shadow: 0 3px 12px rgba(217, 119, 6, 0.45);
+    }
+
+    .logo-text { color: var(--white); line-height: 1.2; }
+    .logo-text strong { font-family: 'Playfair Display', serif; font-size: 1.12rem; letter-spacing: 0.02em; display: block; }
+    .logo-text small { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255, 255, 255, 0.72); }
+
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.10);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--white);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 10px 18px;
+      border-radius: 10px;
+      transition: background 0.25s ease, border-color 0.25s ease;
+    }
+    .btn-back:hover { background: rgba(255, 255, 255, 0.20); border-color: var(--gold); }
+
+    /* ============ HERO (PAGE HEAD) ============ */
+    .page-hero {
+      background: linear-gradient(160deg, #1E3A8A 0%, #152B66 100%);
+      color: var(--white);
+      padding: 56px 0 60px;
+      text-align: center;
+    }
+    .page-hero .kicker {
+      display: inline-block;
+      padding: 7px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(217, 119, 6, 0.45);
+      background: rgba(217, 119, 6, 0.15);
+      color: #FCD34D;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .page-hero h1 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.25; margin-bottom: 12px; }
+    .page-hero p { color: rgba(255, 255, 255, 0.85); font-size: 1rem; }
+    .page-hero p strong { color: var(--white); }
+
+    /* ============ CONTENT ============ */
+    .page-body { padding: 56px 0 80px; flex: 1; }
+
+    .legal-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      padding: 48px 52px;
+    }
+
+    .legal-section { margin-bottom: 40px; }
+    .legal-section:last-child { margin-bottom: 0; }
+
+    .legal-section h2 {
+      font-size: 1.25rem;
+      color: var(--navy);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+    .legal-section h2 .num {
+      color: var(--gold);
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .legal-section p { color: var(--text-light); font-size: 0.97rem; margin-bottom: 10px; }
+    .legal-section ul { margin-top: 8px; }
+    .legal-section ul li {
+      position: relative;
+      padding-left: 22px;
+      color: var(--text-light);
+      font-size: 0.97rem;
+      margin-bottom: 8px;
+    }
+    .legal-section ul li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 11px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .note {
+      margin-top: 36px;
+      padding: 18px 22px;
+      border-left: 4px solid var(--gold);
+      background: rgba(217, 119, 6, 0.07);
+      border-radius: 0 10px 10px 0;
+      font-size: 0.92rem;
+      color: var(--text-light);
+    }
+    .note strong { color: var(--navy); }
+
+    .updated {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    /* ============ FOOTER ============ */
+    .footer {
+      background: #0F1D45;
+      color: rgba(255, 255, 255, 0.8);
+      padding: 44px 0 28px;
+    }
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-bottom: 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .footer-brand p { font-size: 0.9rem; line-height: 1.6; max-width: 360px; margin-top: 14px; }
+    .footer-legal { display: flex; gap: 24px; flex-wrap: wrap; }
+    .footer-legal a { font-size: 0.9rem; transition: color 0.2s ease; position: relative; padding: 4px 0; }
+    .footer-legal a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gold);
+      transition: width 0.25s ease;
+    }
+    .footer-legal a:hover { color: var(--gold); }
+    .footer-legal a:hover::after { width: 100%; }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding-top: 24px;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 720px) {
+      .legal-box { padding: 32px 26px; }
+      .header-inner { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .btn-back { align-self: stretch; justify-content: center; }
+      .footer-top { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Rubens Keselowski Advocacia">
+        <div class="logo-mark">RK</div>
+        <div class="logo-text">
+          <strong>RUBENS KESELOWSKI</strong>
+          <small>Advocacia</small>
+        </div>
+      </a>
+      <a href="index.html" class="btn-back">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+        Voltar ao Site Principal
+      </a>
+    </div>
+  </header>
+
+  <!-- PAGE HEAD -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="kicker">Termos &bull; OAB e Provimento nº 205/2021</span>
+      <h1>Termos e Condições de Uso</h1>
+      <p><strong>Rubens Keselowski Advocacia &amp; Consultoria Jurídica</strong></p>
+    </div>
+  </section>
+
+  <!-- CONTENT -->
+  <main class="page-body">
+    <div class="container">
+      <div class="legal-box">
+
+        <section class="legal-section">
+          <h2><span class="num">1.</span> Caráter Informativo</h2>
+          <p>Todo o conteúdo deste site possui <strong>caráter meramente informativo e educacional</strong>, em conformidade com o <strong>Código de Ética e Disciplina da OAB</strong> e com o <strong>Provimento nº 205/2021</strong> do Conselho Federal da OAB, que regulamenta a publicidade e a informação na Advocacia.</p>
+          <p>Nenhuma informação publicada neste site constitui <strong>consulta jurídica formal ou parecer jurídico</strong>, tampouco substitui a análise individualizada do seu caso por um advogado habilitado.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="num">2.</span> Solicitação de Atendimento</h2>
+          <p>As solicitações de atendimento enviadas por meio de <strong>formulários ou pelo WhatsApp</strong> estão sujeitas à:</p>
+          <ul>
+            <li>Análise prévia de <strong>conflito de interesses</strong>;</li>
+            <li>Confirmação da <strong>disponibilidade da equipe</strong>;</li>
+            <li>Avalição de viabilidade técnica e legal do caso apresentado.</li>
+          </ul>
+          <p>O envio de mensagens ou o preenchimento de formulários <strong>não gera, por si só, automática constituição de vínculo de patrocínio jurídico</strong>, que somente se forma após a formalização do contrato de honorários.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="num">3.</span> Propriedade Intelectual</h2>
+          <p>Todo o conteúdo deste site — incluindo <strong>textos, artigos, marcas, logotipos, layout, design e elementos gráficos</strong> — pertence exclusivamente ao escritório <strong>Rubens Keselowski Advocacia &amp; Consultoria Jurídica</strong>.</p>
+          <p>É vedada a reprodução, distribuição ou utilização comercial de qualquer conteúdo sem autorização prévia e expressa do escritório, nos termos da legislação de direitos autorais (Lei nº 9.610/1998).</p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="num">4.</span> Limitação de Responsabilidade</h2>
+          <p>O escritório <strong>não se responsabiliza por decisões tomadas</strong> por usuários com base em artigos, textos genéricos ou informações publicadas neste site, <strong>sem a prévia consulta técnica individualizada</strong> com profissional habilitado.</p>
+          <p>Cada caso concreto possui particularidades que exigem avaliação específica, de modo que informações de caráter geral não podem ser aplicadas automaticamente a situações individuais.</p>
+        </section>
+
+        <section class="legal-section">
+          <h2><span class="num">5.</span> Foro e Legislação Aplicável</h2>
+          <p>Estes Termos são regidos pela <strong>legislação brasileira</strong>. Fica <strong>eleito o Foro da Comarca da sede do escritório</strong> como competente para dirimir quaisquer controvérsias decorrentes do uso deste site, com renúncia expressa a qualquer outro, por mais privilegiado que seja.</p>
+          <div class="note">
+            <strong>Fale conosco:</strong> e-mail <a href="mailto:contato@rubenkeselowski.adv.br" style="color:var(--navy);text-decoration:underline;">contato@rubenkeselowski.adv.br</a> ou telefone/WhatsApp (00) 00000-0000.
+          </div>
+        </section>
+
+        <p class="updated">Estes Termos podem ser atualizados periodicamente. A utilização continuada do site implica a aceitação das condições vigentes na respectiva data de acesso.</p>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-mark">RK</div>
+            <div class="logo-text">
+              <strong>RUBENS KESELOWSKI</strong>
+              <small>Advocacia</small>
+            </div>
+          </div>
+          <p>Rubens Keselowski Advocacia &amp; Consultoria Jurídica. Atuação estratégica, rigor técnico e defesa intransigente de direitos. OAB/XXX XXXXX.</p>
+        </div>
+        <nav class="footer-legal" aria-label="Links legais">
+          <a href="privacidade.html">Política de Privacidade</a>
+          <a href="termos.html">Termos de Uso</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Rubens Keselowski Advocacia &amp; Consultoria Jurídica. Todos os direitos reservados.</span>
+        <a href="index.html" style="color:var(--gold);font-size:0.85rem;">Voltar ao site principal &rarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
