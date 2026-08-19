@@ -659,7 +659,6 @@
       grid-template-columns: 1.4fr 1fr 1fr;
       gap: 48px;
       padding-bottom: 48px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
     }
 
     .footer-brand .logo-text { margin-bottom: 18px; }
@@ -680,52 +679,17 @@
 
     .footer-bottom {
       display: flex;
-      flex-direction: column;
-      gap: 14px;
-      padding-top: 26px;
-      font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.6);
-    }
-    .footer-base {
-      display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 14px;
       flex-wrap: wrap;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      font-size: 0.8125rem;
+      color: rgba(255, 255, 255, 0.55);
     }
-    .footer-base .legal { display: flex; gap: 22px; }
-    .footer-base .legal a:hover { color: var(--gold); }
-    .dev-credit {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 4px;
-      text-align: center;
-      padding-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.10);
-    }
-
-    /* ============ CRÉDITO DO DESENVOLVEDOR ============ */
-    .text-xs { font-size: 0.75rem; line-height: 1rem; }
-    .text-purple-200\/80 { color: rgb(233 213 255 / 0.8); }
-    .font-bold { font-weight: 700; }
-    .pointer-events-none { pointer-events: none; }
-    .select-none { -webkit-user-select: none; user-select: none; }
-    .bg-gradient-to-r {
-      background-image: linear-gradient(to right, var(--tw-gradient-stops));
-    }
-    .from-\[\#E045FF\] {
-      --tw-gradient-from: #E045FF;
-      --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to, transparent);
-    }
-    .via-\[\#8B5CF6\] {
-      --tw-gradient-to: rgb(139 92 246 / 0);
-      --tw-gradient-stops: var(--tw-gradient-from), #8B5CF6, var(--tw-gradient-to);
-    }
-    .to-\[\#00F0FF\] { --tw-gradient-to: #00F0FF; }
-    .bg-clip-text { -webkit-background-clip: text; background-clip: text; }
-    .text-transparent { color: transparent; }
-    .drop-shadow-\[0_0_8px_rgba\(0\,240\,255\,0\.3\)\] { filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.3)); }
+    .footer-credit a { color: var(--gold); font-weight: 600; }
+    .footer-credit a:hover { text-decoration: underline; opacity: 0.85; }
 
     /* ============ COOKIE BANNER ============ */
     .cookie-banner {
@@ -828,7 +792,7 @@
       .hero { padding: 70px 0 80px; }
       .hero-stats { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; gap: 34px; }
-      .footer-base { justify-content: center; text-align: center; }
+      .footer-bottom { justify-content: center; text-align: center; }
       .hero-actions .btn { width: 100%; }
       .cookie-inner { flex-direction: column; align-items: flex-start; }
       .cookie-actions { width: 100%; }
@@ -1213,6 +1177,8 @@
             <li><a href="#diferenciais">Diferenciais</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#contato">Contato</a></li>
+            <li><a href="privacidade.html">Política de Privacidade</a></li>
+            <li><a href="termos.html">Termos de Uso</a></li>
           </ul>
         </div>
 
@@ -1228,16 +1194,10 @@
       </div>
 
       <div class="footer-bottom">
-        <div class="footer-base">
-          <span>&copy; <span id="year"></span> Rubens Keselowski Advocacia &amp; Consultoria Jurídica. Todos os direitos reservados.</span>
-          <div class="legal">
-            <a href="privacidade.html">Política de Privacidade</a>
-            <a href="termos.html">Termos de Uso</a>
-          </div>
-        </div>
-        <p class="dev-credit pointer-events-none select-none" aria-hidden="true">
-          <span class="text-xs text-purple-200/80">Desenvolvido por </span>
-          <span class="font-bold bg-gradient-to-r from-[#E045FF] via-[#8B5CF6] to-[#00F0FF] bg-clip-text text-transparent drop-shadow-[0_0_8px_rgba(0,240,255,0.3)]">Master Web Designer</span>
+        <span>&copy; <span id="year"></span> Rubens Keselowski Advocacia &amp; Consultoria Jurídica. Todos os direitos reservados.</span>
+        <p class="footer-credit">
+          Desenvolvido por
+          <a href="https://master-web-designer.vercel.app/" target="_blank" rel="noopener noreferrer"><strong>Master Web Designer</strong></a>
         </p>
       </div>
     </div>
