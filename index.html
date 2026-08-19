@@ -679,16 +679,31 @@
     .footer ul a:hover { color: var(--gold); }
 
     .footer-bottom {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      align-items: center;
+      display: flex;
+      flex-direction: column;
       gap: 14px;
       padding-top: 26px;
       font-size: 0.85rem;
       color: rgba(255, 255, 255, 0.6);
     }
-    .footer-bottom .legal { display: flex; gap: 22px; justify-self: end; }
-    .footer-bottom .legal a:hover { color: var(--gold); }
+    .footer-base {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .footer-base .legal { display: flex; gap: 22px; }
+    .footer-base .legal a:hover { color: var(--gold); }
+    .dev-credit {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      text-align: center;
+      padding-top: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.10);
+    }
 
     /* ============ CRÉDITO DO DESENVOLVEDOR ============ */
     .text-xs { font-size: 0.75rem; line-height: 1rem; }
@@ -813,8 +828,7 @@
       .hero { padding: 70px 0 80px; }
       .hero-stats { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; gap: 34px; }
-      .footer-bottom { grid-template-columns: 1fr; justify-items: center; text-align: center; }
-      .footer-bottom .legal { justify-self: center; }
+      .footer-base { justify-content: center; text-align: center; }
       .hero-actions .btn { width: 100%; }
       .cookie-inner { flex-direction: column; align-items: flex-start; }
       .cookie-actions { width: 100%; }
@@ -1214,15 +1228,17 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; <span id="year"></span> Rubens Keselowski Advocacia &amp; Consultoria Jurídica. Todos os direitos reservados.</span>
-        <span class="pointer-events-none select-none" aria-hidden="true">
+        <div class="footer-base">
+          <span>&copy; <span id="year"></span> Rubens Keselowski Advocacia &amp; Consultoria Jurídica. Todos os direitos reservados.</span>
+          <div class="legal">
+            <a href="privacidade.html">Política de Privacidade</a>
+            <a href="termos.html">Termos de Uso</a>
+          </div>
+        </div>
+        <p class="dev-credit pointer-events-none select-none" aria-hidden="true">
           <span class="text-xs text-purple-200/80">Desenvolvido por </span>
           <span class="font-bold bg-gradient-to-r from-[#E045FF] via-[#8B5CF6] to-[#00F0FF] bg-clip-text text-transparent drop-shadow-[0_0_8px_rgba(0,240,255,0.3)]">Master Web Designer</span>
-        </span>
-        <div class="legal">
-          <a href="privacidade.html">Política de Privacidade</a>
-          <a href="termos.html">Termos de Uso</a>
-        </div>
+        </p>
       </div>
     </div>
   </footer>
